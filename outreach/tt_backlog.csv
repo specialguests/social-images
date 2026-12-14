@@ -2,13 +2,13 @@ handle,userId,exam,followers,status,reason
 fav_xo,6736266889750365189,mcat,2052,blocked,TikTok refused send 14 Dec (Community Guidelines); never retry
 pre.medmac,7594503166520656910,mcat,1798,ok,
 farahdiaries,7713255631179940877,mcat,220,ok,
-pinkscrubsclubb,18181589,gamsat,16000,ok,
-alissawxn,6799116816247555074,gamsat,6370,ok,
-scrubsdownunder,6921435284962509829,gamsat,741,ok,
-lovealwaysn,7473628849226925063,gamsat,3720,ok,
-kathybiomed,7189595962548503553,gamsat,600,ok,
-emilyrose212121,7425826561838449671,gamsat,6132,ok,
-kirracsurhes,6665906589415227397,gamsat,4902,ok,
+pinkscrubsclubb,18181589,gamsat,16000,reject,Instagram: no account
+alissawxn,6799116816247555074,gamsat,6370,sent,14 Dec on Instagram from projectmedschool_gamsat
+scrubsdownunder,6921435284962509829,gamsat,741,sent,14 Dec on Instagram from projectmedschool_gamsat
+lovealwaysn,7473628849226925063,gamsat,3720,sent,14 Dec on Instagram from projectmedschool_gamsat
+kathybiomed,7189595962548503553,gamsat,600,reject,Instagram: no account
+emilyrose212121,7425826561838449671,gamsat,6132,reject,Instagram: no account
+kirracsurhes,6665906589415227397,gamsat,4902,sent,14 Dec on Instagram from projectmedschool_gamsat
 cassie.bui,6716695361140065285,mcat,2172,sent,14 Dec on Instagram from projectmedschool
 rntodrjen,7348111757157991466,mcat,267,sent,14 Dec on Instagram from projectmedschool
 futuredrarav,7201918981677843499,mcat,1616,sent,14 Dec on Instagram from projectmedschool
@@ -24,9 +24,9 @@ luluwdh,6876448853882061829,mcat,1272,ok,
 chloepremed,7663533968491774989,mcat,669,ok,re-added: age rule relaxed
 dr_jasminepsychiatry,7296747624308540459,mcat,5156,ok,
 coconutlainey,6751185357456589830,mcat,8299,ok,
-kimreneexo,6789750663024919557,gamsat,2058,ok,
-ageminfinance,7471750424874796064,gamsat,1528,ok,
-chloemedstudent,7275043873888961568,gamsat,5241,ok,
+kimreneexo,6789750663024919557,gamsat,2058,reject,Instagram: no account
+ageminfinance,7471750424874796064,gamsat,1528,reject,Instagram: no account
+chloemedstudent,7275043873888961568,gamsat,5241,reject,Instagram: no account
 medwithkena,6747698224700621829,mcat,484,ok,
 laurenadia3,7037727995372766213,mcat,3458,ok,
 mikaelaabrown,6726143315073811462,mcat,266,ok,
@@ -35,27 +35,27 @@ sydneytheekidney,6729627149693699077,mcat,1653,ok,
 mason__c09,6618197872402612230,mcat,13400,ok,
 theunfilteredtea,7115277792459375658,mcat,6060,ok,
 alexcobia,6651267705373573126,mcat,36500,ok,
-medwithzoe,7620596797769319431,gamsat,1924,ok,
-thefoodanatomist,6916143131513095173,gamsat,5525,ok,
-younginmed,7446125967741240353,gamsat,922,ok,also in ig backlog
+medwithzoe,7620596797769319431,gamsat,1924,sent,14 Dec on Instagram from projectmedschool_gamsat
+thefoodanatomist,6916143131513095173,gamsat,5525,sent,14 Dec on Instagram from projectmedschool_gamsat
+younginmed,7446125967741240353,gamsat,922,sent,14 Dec on Instagram from projectmedschool_gamsat
 ethan.premed,7293053330921784362,mcat,286,ok,
 janineiveyy,7075401030780044330,mcat,7183,ok,
 bubbleguppiesmed,7625343556312040461,mcat,8556,ok,
 paginglife,6854381582435746822,mcat,2509,ok,
-marathon2medicine,7454432962858173486,gamsat,9716,ok,
-helia.vand,6767678056272593925,gamsat,8514,ok,
-harrytheadventurer,7013652841643181062,gamsat,2043,ok,
-ema1ee,75804451453726720,gamsat,1167,ok,
+marathon2medicine,7454432962858173486,gamsat,9716,sent,14 Dec on Instagram from projectmedschool_gamsat
+helia.vand,6767678056272593925,gamsat,8514,sent,14 Dec on Instagram from projectmedschool_gamsat
+harrytheadventurer,7013652841643181062,gamsat,2043,reject,Instagram: no account
+ema1ee,75804451453726720,gamsat,1167,reject,Instagram: no account
 briannagonzalez96,6814963649250837510,mcat,7790,ok,
 graceanatomymd,6747406222235042822,mcat,1437,ok,
 jessie_fei,6717730158059340805,mcat,566,ok,
-life.withkiana,7087289143638590470,gamsat,7678,ok,
+life.withkiana,7087289143638590470,gamsat,7678,reject,Instagram: no account
 negarasliii,6772393003530961926,mcat,6686,ok,
 leasaroufiim,6735523381595309061,mcat,31700,ok,
-uncommonmedstudent,7277692125780034566,gamsat,1773,ok,
+uncommonmedstudent,7277692125780034566,gamsat,1773,reject,Instagram: no account
 kaylin_ngo,6780475827176948741,mcat,7294,ok,
 himynameisgarrett,6729948437489468422,mcat,2314,ok,
-jjesssmith,6713351323175109638,gamsat,5494,ok,
+jjesssmith,6713351323175109638,gamsat,5494,reject,"Instagram: no account (ig.me unavailable; profile private, no Message button)"
 ashleychristina123,6790547800855036934,mcat,3144,ok,
 shannon_pharmd,7511488258758362158,mcat,1047,reject,pharmacist
 hazeymd,7271474633781937158,mcat,1658,ok,
@@ -65,10 +65,10 @@ dr.taliathomas,7495549777045816366,mcat,5232,ok,also in ig backlog
 drsaucisavi,6794274386197103622,mcat,692,ok,
 dr.urobaddie,6734494448014984198,mcat,5727,ok,
 ashmedicine,7094753930014229547,mcat,91200,ok,
-si.diary,7536594569459467286,gamsat,16400,ok,
+si.diary,7536594569459467286,gamsat,16400,sent,14 Dec on Instagram from projectmedschool_gamsat
 tiffelle3,6799052489427338245,mcat,2449,ok,
 sanju.munni,6906541739009311750,mcat,69400,ok,
-drmichaelsays,6756053741180322822,gamsat,580400,ok,
+drmichaelsays,6756053741180322822,gamsat,580400,sent,14 Dec on Instagram from projectmedschool_gamsat
 isabellakmed,6817276608253625350,mcat,5454,ok,
 pxnzs_,6803030787287811078,mcat,1119,reject,exam unclear (Greece/Italy)
 roujwan,7603014515722142742,mcat,12100,reject,exam unclear
@@ -80,25 +80,25 @@ elena_oms3,7473187517205677102,mcat,5192,reject,promotes another prep discount
 doctorlizado,7017182859715560454,mcat,1611,ok,
 toritildenmed,6627832109212991494,mcat,11700,ok,
 nina.medjourney,7639356326384174098,mcat,1728,ok,
-fishymed,6747991634687230982,gamsat,7081,ok,
+fishymed,6747991634687230982,gamsat,7081,sent,14 Dec on Instagram from projectmedschool_gamsat
 soobxnpark,7306032739878519850,mcat,2278,ok,
 madelineinmedicine,6663949844983365638,mcat,19500,ok,
 dr_josh98,6731176547825681414,mcat,57400,ok,
-nicole.ik,6933222,gamsat,3631,ok,
+nicole.ik,6933222,gamsat,3631,sent,14 Dec on Instagram from projectmedschool_gamsat
 laila.sultani,6954236994772173830,mcat,111800,ok,
 sabineobagi,6785690383075755014,mcat,21300,ok,
 drlindseycaywood,110615419886923776,mcat,4839,ok,
 __destinylanae,6897854176858145797,mcat,329800,ok,
 camcamrenee,6772805456643015685,mcat,7882,ok,
 shevaaamd,6757421290686612486,mcat,27900,ok,
-drshezzy,27441849,gamsat,933,ok,
+drshezzy,27441849,gamsat,933,sent,14 Dec on Instagram from projectmedschool_gamsat
 helenasthesia,6876941519618589701,mcat,13000,ok,
 sydney.green276,7579031592133461005,mcat,512,reject,partner of 1 Source Medicine
-faithfullyxo,7438267169933116437,gamsat,1423,ok,
-aditvslifts,6735305964675351557,gamsat,6437,ok,
+faithfullyxo,7438267169933116437,gamsat,1423,reject,Instagram: no account
+aditvslifts,6735305964675351557,gamsat,6437,sent,14 Dec on Instagram from projectmedschool_gamsat
 natiprietoo,195034574064971776,mcat,1620,ok,
 bayleysjourney,6734452074735649797,mcat,7039,ok,
-court.mcgregor,6810984743272170501,gamsat,22300,ok,
+court.mcgregor,6810984743272170501,gamsat,22300,reject,Instagram: no account
 premedvan,7461841260279956510,mcat,491,ok,re-added: age rule relaxed
 matt2fastt,6706536393291039750,mcat,4811,ok,
 caaandilee2md,7069235635731235882,mcat,9125,ok,
@@ -112,27 +112,27 @@ milan.med7,6615598466655043589,mcat,4449,ok,
 nurse.rachel.md,6843758981547607045,mcat,28600,ok,
 drhannahrobson,7422877548385731590,mcat,2930,ok,
 averysthesiology,6609832952585256965,mcat,9100,ok,
-steph.oscope,7328567539352323105,gamsat,213,ok,
+steph.oscope,7328567539352323105,gamsat,213,reject,Instagram: no account
 seelahinrichss,6715941460162528262,mcat,11100,ok,
 allisontay_,6939324399925806085,mcat,1403,reject,Instagram: no account (ig.me thread blank)
 thedaisysanchez,6780481716223689733,mcat,1500000,sent,14 Dec on Instagram from projectmedschool
 med.josh,6781570800702014470,mcat,97600,reject,Instagram: no account (page not available)
 shahadmamalchi,127637737851174912,mcat,11800,reject,Instagram: no account (page not available)
-teresayaang,21312301,gamsat,1131,ok,
+teresayaang,21312301,gamsat,1131,sent,14 Dec on Instagram from projectmedschool_gamsat
 dr.taymessick,7261631224241112107,mcat,5085,reject,Instagram: no account (page not available)
 obgynadventures,7568974233284756493,mcat,2465,sent,14 Dec on Instagram from projectmedschool
 liciugh,7059903865953469487,mcat,304400,sent,14 Dec on Instagram from projectmedschool
 _rachelsouthard,7017149977562514438,mcat,18400,reject,Instagram: no account (page not available)
 tayjmitchell,6765190291869615109,mcat,2575,reject,Instagram: no account (page not available)
-keyyuhnah,7003693291943543809,gamsat,4907,ok,
-trisha_med,7183329791037719557,gamsat,958,ok,
+keyyuhnah,7003693291943543809,gamsat,4907,reject,Instagram: no account
+trisha_med,7183329791037719557,gamsat,958,reject,Instagram: no account
 tayzoel,6734855961012225029,mcat,10400,reject,Instagram: no account (page not available)
 rayhanah_med,6797614543263810566,mcat,8439,reject,Instagram: no account (page not available)
 adrinoemii,7120367176978252846,mcat,765,reject,Instagram: no account (page not available)
 drtasiaisbell,6806870514209604614,mcat,23100,sent,14 Dec on Instagram from projectmedschool
 rybphotos,7500693087632458782,mcat,217,reject,Instagram: no account (page not available)
 medicalstudentlife,6748963476491060230,mcat,138600,sent,14 Dec on Instagram from projectmedschool
-dremilykelly,7152791993172624389,gamsat,1480,ok,
+dremilykelly,7152791993172624389,gamsat,1480,sent,14 Dec on Instagram from projectmedschool_gamsat
 dr.gabss,6765681935245394949,mcat,5488,reject,Instagram: no account (page not available)
 notdeliveryy,6678371826705646597,mcat,49100,ok,
 marriedinscrubs,6761908941145621509,mcat,604,sent,14 Dec on Instagram from projectmedschool
@@ -149,9 +149,9 @@ emilyfoit,6791895625716204549,mcat,23000,reject,Instagram: no account (page not 
 victoriiahan,6761388522659169286,mcat,10500,reject,Instagram: no account (page not available)
 pagingdrares,7320303267844801568,mcat,16300,ok,same person as ig pagingdr.ares
 residentdrbarbie,6911925078179939334,mcat,14000,reject,Instagram: no account (page not available)
-marietarawallie,6789886153530672134,gamsat,1391,ok,
-aish_gopi,6839816435401982982,gamsat,1921,ok,
-doctormarkie,6806755915560977414,gamsat,5060,ok,
+marietarawallie,6789886153530672134,gamsat,1391,sent,14 Dec on Instagram from projectmedschool_gamsat
+aish_gopi,6839816435401982982,gamsat,1921,sent,14 Dec on Instagram from projectmedschool_gamsat
+doctormarkie,6806755915560977414,gamsat,5060,reject,Instagram: no account
 sarvanimd,6776259848348288006,mcat,10700,sent,14 Dec on Instagram from projectmedschool
 carolineeemd,7058717239672554542,mcat,31500,sent,14 Dec on Instagram from projectmedschool
 mandem.rounds,7422395442586158086,mcat,7132,sent,14 Dec on Instagram from projectmedschool
@@ -172,14 +172,14 @@ karissachardmd,7594980055634379789,mcat,2348,ok,
 rachbabettemd,6822472251876475909,mcat,12200,ok,
 doctorannika,6752983841596539910,mcat,28000,ok,
 doctorameliaa,6675247190120989702,gamsat,1564,reject,sells mock interviews
-dr.kausarshah,7205309273021776901,gamsat,384,ok,
-bnay143,143831337647587328,gamsat,280,ok,
-narendude19,6616498393983565829,gamsat,1035,ok,
+dr.kausarshah,7205309273021776901,gamsat,384,contacted,already contacted 20 Nov 2026
+bnay143,143831337647587328,gamsat,280,reject,Instagram: no account
+narendude19,6616498393983565829,gamsat,1035,reject,Instagram: no account
 funnyheartdoc,7374890610283119659,mcat,11100,ok,
 iya_agha,6720055270217253893,mcat,18900,ok,
 shreyasharma.md,297896874626490368,mcat,8985,ok,
 doctorkaranmd,7012289942273737733,mcat,1357,ok,
 nadiaselod,6775668061603120134,mcat,44200,ok,
 umaliv,6632786885466062853,mcat,4270,ok,
-diana.yk.ng,7027917926205637638,gamsat,4228,ok,
-heyits.april,7559236031498060833,gamsat,1938,ok,
+diana.yk.ng,7027917926205637638,gamsat,4228,sent,14 Dec on Instagram from projectmedschool_gamsat
+heyits.april,7559236031498060833,gamsat,1938,sent,14 Dec on Instagram from projectmedschool_gamsat
