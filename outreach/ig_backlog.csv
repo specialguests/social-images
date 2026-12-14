@@ -1,22 +1,22 @@
 handle,exam,followers,status,reason,source
-premedamir,mcat,1357,ok,,ig_dm_backlog 13 Dec
-estebanzmejia,mcat,5009,ok,,ig_dm_backlog 13 Dec
-salmabfh.med,mcat,14000,ok,,ig_dm_backlog 13 Dec
-rubye0115f,mcat,1413,ok,,ig_dm_backlog 13 Dec
+premedamir,mcat,1357,reject,no Message button; links prepcat.net,ig_dm_backlog 13 Dec
+estebanzmejia,mcat,5009,reject,profile unavailable,ig_dm_backlog 13 Dec
+salmabfh.med,mcat,14000,sent,14 Dec from projectmedschool_hpat,ig_dm_backlog 13 Dec
+rubye0115f,mcat,1413,sent,14 Dec from projectmedschool_hpat,ig_dm_backlog 13 Dec
 doctorizzah,gamsat,367,ok,,ig_dm_backlog 13 Dec
-emilyguomed,mcat,462,ok,,ig_dm_backlog 13 Dec
-somerdoesscience,mcat,4621,ok,,ig_dm_backlog 13 Dec
-md.with.jd,mcat,434,ok,,ig_dm_backlog 13 Dec
-documentingmymedjourney,mcat,4964,ok,,ig_dm_backlog 13 Dec
+emilyguomed,mcat,462,contacted,already messaged 27 Nov,ig_dm_backlog 13 Dec
+somerdoesscience,mcat,4621,sent,14 Dec from projectmedschool_hpat,ig_dm_backlog 13 Dec
+md.with.jd,mcat,434,sent,14 Dec from projectmedschool_hpat,ig_dm_backlog 13 Dec
+documentingmymedjourney,mcat,4964,sent,14 Dec from projectmedschool_hpat,ig_dm_backlog 13 Dec
 __centralzee__,mcat,5490,ok,re-added: age rule relaxed,ig_dm_backlog 13 Dec
-premedwithtobs,mcat,6136,ok,,ig_dm_backlog 13 Dec
-thealexsnguyen,mcat,5475,ok,,ig_dm_backlog 13 Dec
-onceuponadoctorr,mcat,1000000,ok,,ig_dm_backlog 13 Dec
+premedwithtobs,mcat,6136,sent,14 Dec from projectmedschool_hpat,ig_dm_backlog 13 Dec
+thealexsnguyen,mcat,5475,sent,14 Dec from projectmedschool_hpat,ig_dm_backlog 13 Dec
+onceuponadoctorr,mcat,1000000,sent,14 Dec from projectmedschool_hpat,ig_dm_backlog 13 Dec
 alexdoesthings__,mcat,7986,reject,no med content,ig_dm_backlog 13 Dec
-medwithstar,mcat,452,ok,,ig_dm_backlog 13 Dec
+medwithstar,mcat,452,contacted,already messaged 27 Nov,ig_dm_backlog 13 Dec
 advika.singh,mcat,149000,reject,exam unclear (India),ig_dm_backlog 13 Dec
-gabrielle_renee_med,mcat,2490,ok,,ig_dm_backlog 13 Dec
-palomaknight03,mcat,1050,ok,,ig_dm_backlog 13 Dec
+gabrielle_renee_med,mcat,2490,reject,no Message button,ig_dm_backlog 13 Dec
+palomaknight03,mcat,1050,reject,no Message button,ig_dm_backlog 13 Dec
 isaiahmdjourney,mcat,504,reject,runs own MCAT product,ig_dm_backlog 13 Dec
 alfonso.speaks,mcat,30000,reject,no med content,ig_dm_backlog 13 Dec
 thecurlymed,mcat,22000,ok,,ig_dm_backlog 13 Dec
@@ -34,7 +34,7 @@ kathy_road_to_med,mcat,952,ok,,ig_dm_backlog 13 Dec
 drlizzieinaus,gamsat,22000,ok,,ig_dm_backlog 13 Dec
 nickjjfish,gamsat,14000,ok,,ig_dm_backlog 13 Dec
 dr.chaimaza,gamsat,1373,reject,paid guidance business,ig_dm_backlog 13 Dec
-duognosis,gamsat,287,ok,,ig_dm_backlog 13 Dec
+duognosis,gamsat,287,contacted,already has Stripe code DUOGNOSIS10,ig_dm_backlog 13 Dec
 addyintheory,gamsat,2003,reject,linked to selfmademedics (prep company),ig_dm_backlog 13 Dec
 girlydoc.md,mcat,3293,ok,,ig_dm_backlog 13 Dec
 iqbal_heba,hpat,1656,contacted,already messaged (found in chat 14 Dec),ig_dm_backlog 13 Dec
@@ -86,7 +86,7 @@ jessicalittlee,gamsat,2799,reject,agency-managed (rep),ig_dm_backlog 13 Dec
 findingneehu,gamsat,1616,ok,,ig_dm_backlog 13 Dec
 yejinxseox,imat,4502,ok,,ig_dm_backlog 13 Dec
 _amelia.janiak_,hpat,6870,reject,no Message button,ig_dm_backlog 13 Dec
-unknowndiaries1_,hpat,494,ok,chat empty 14 Dec,ig_dm_backlog 13 Dec
+unknowndiaries1_,hpat,494,sent,14 Dec from projectmedschool_hpat,ig_dm_backlog 13 Dec
 aprovaitalia,imat,3154,reject,business,ig_dm_backlog 13 Dec
 provinciapavese,imat,63000,reject,business,ig_dm_backlog 13 Dec
 asst_pavia,imat,3157,reject,institution,ig_dm_backlog 13 Dec
