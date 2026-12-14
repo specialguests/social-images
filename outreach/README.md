@@ -10,3 +10,4 @@ Rebuilt 14 Dec 2026 from what survived in browser storage (Instagram send log of
 
 ## Rules changed by the owner
 - 14 Dec 2026: no longer require explicit proof of being over 18. Still skip anyone who looks like a school student (high school, GCSE, A-level, Leaving Cert etc.).
+- 14 Dec 2026: TikTok blocks first messages, so TikTok backlog creators are messaged on Instagram under the same handle. Open the chat with https://ig.me/m/HANDLE (works even when the profile hides its Message button), check the chat is empty, then send.
