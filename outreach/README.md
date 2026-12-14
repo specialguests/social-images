@@ -1,0 +1,9 @@
+# Project Med School outreach lists
+
+Kept here (not in browser storage) so logouts or cleared browsers can't lose them.
+
+- `contacted.csv` – everyone already messaged or emailed. Check before any first message or email; append after every send.
+- `ig_backlog.csv`, `tt_backlog.csv` – collected creators, reviewed (status ok / reject + reason).
+- `queue_YYYY-MM-DD.csv` – the night's queue of exact messages awaiting the owner's "send".
+
+Rebuilt 14 Dec 2026 from what survived in browser storage (Instagram send log of 12 Dec, Instagram "contacted" flags, TikTok @projectmedschool_mcat chats). Sends before 12 Dec are not all listed, so every chat is still checked for earlier messages before sending.
